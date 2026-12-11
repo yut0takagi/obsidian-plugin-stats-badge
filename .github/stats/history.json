@@ -715,6 +715,10 @@
    {
     "date": "2026-12-10",
     "downloads": 2294
+   },
+   {
+    "date": "2026-12-11",
+    "downloads": 2312
    }
   ],
   "meeting-detector": [
@@ -1485,6 +1489,10 @@
    {
     "date": "2026-12-10",
     "downloads": 535
+   },
+   {
+    "date": "2026-12-11",
+    "downloads": 538
    }
   ],
   "system-recording": [
@@ -3038,6 +3046,10 @@
    },
    {
     "date": "2026-12-10",
+    "downloads": 295
+   },
+   {
+    "date": "2026-12-11",
     "downloads": 295
    }
   ]
