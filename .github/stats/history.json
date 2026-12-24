@@ -489,6 +489,10 @@
    {
     "date": "2026-12-23",
     "downloads": 1835
+   },
+   {
+    "date": "2026-12-24",
+    "downloads": 1848
    }
   ],
   "pptx-studio": [
@@ -775,6 +779,10 @@
    {
     "date": "2026-12-23",
     "downloads": 2450
+   },
+   {
+    "date": "2026-12-24",
+    "downloads": 2461
    }
   ],
   "meeting-detector": [
@@ -1597,6 +1605,10 @@
    {
     "date": "2026-12-23",
     "downloads": 553
+   },
+   {
+    "date": "2026-12-24",
+    "downloads": 555
    }
   ],
   "system-recording": [
@@ -3202,6 +3214,10 @@
    },
    {
     "date": "2026-12-23",
+    "downloads": 306
+   },
+   {
+    "date": "2026-12-24",
     "downloads": 306
    }
   ]
