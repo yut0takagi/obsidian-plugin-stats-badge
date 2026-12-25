@@ -12,11 +12,11 @@
     "cli": "node --experimental-strip-types src/cli.ts"
   },
   "devDependencies": {
-    "@types/node": "^22.10.2",
-    "@vercel/ncc": "^0.38.3",
-    "typescript": "^5.7.2"
+    "@types/node": "^26.6.12",
+    "@vercel/ncc": "^0.45.1",
+    "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@actions/core": "^2.0.3"
+    "@actions/core": "^3.0.1"
   }
 }
